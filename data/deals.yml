@@ -266,7 +266,7 @@ deals:
   - vendor: Allow Some Deny All
     category: hardware
     offer: "Holiday sale on hacker and cybersecurity-themed vinyl stickers"
-    discount: "$20 off + free shipping on orders over $25"
+    discount: "20% off + free shipping on orders over $25"
     code: ""
     ends: 2026-12-31
     url: https://shop.allowsomedenyall.com/
