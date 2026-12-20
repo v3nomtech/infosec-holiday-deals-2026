@@ -263,6 +263,17 @@ deals:
     notes: "Runs Dec 7–20, 2026 (PST), so it ends today. Not valid on new arrivals, backorders or pre-orders."
     last_checked: 2026-12-20
 
+  - vendor: Allow Some Deny All
+    category: hardware
+    offer: "Holiday sale on hacker and cybersecurity-themed vinyl stickers"
+    discount: "$20 off + free shipping on orders over $25"
+    code: ""
+    ends: 2026-12-31
+    url: https://shop.allowsomedenyall.com/
+    source: vendor
+    notes: "Independently designed and produced hacker and InfoSec stickers. The STICKIT20 promotion is automatically applied to qualifying orders. No manual coupon entry required."
+    last_checked: 2026-12-20
+
   # ───────────────────────── Free holiday events ─────────────────────────
 
   - vendor: pwn.college — Advent of Pwn 2026
