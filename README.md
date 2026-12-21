@@ -24,9 +24,9 @@
 > Prices, codes and dates change without notice. **Always confirm on the vendor's checkout page before you pay.** Spot something wrong or a new deal? [Open an issue](../../issues/new/choose) or send a PR.
 
 <!-- DEALS:START -->
-**24 live** · **0 upcoming** · **13 not announced yet** · 1 expired — _statuses auto-refreshed Dec 20, 2026_
+**22 live** · **0 upcoming** · **13 not announced yet** · 3 expired — _statuses auto-refreshed Dec 21, 2026_
 
-> 🎄 5 days to Christmas · 🎆 12 days to New Year
+> 🎄 4 days to Christmas · 🎆 11 days to New Year
 
 ## ⭐ Featured deals
 
@@ -38,11 +38,11 @@
 
 ### ⏰ Ending next
 
-- **[Ledger](https://shop.ledger.com/pages/holiday-specials)** · Up to 30% off (e.g. Nano Gen5 $143, Flex $174) · ends Dec 20, 2026
-- **[GL.iNet](https://www.gl-inet.com/en-us/pages/holiday-tech-deals2026)** · Up to 20% off · ends Dec 20, 2026
 - **[OSINT4Fun — Advent of OSINT 2026](https://en.osint4fun.eu/)** · Free · ends Dec 24, 2026
 - **[TryHackMe — Advent of Cyber 2026](https://tryhackme.com/adventofcyber26)** · Free · ends Dec 24, 2026
 - **[pwn.college — Advent of Pwn 2026](https://pwn.college/)** · Free · ends Dec 25, 2026
+- **[NordVPN](https://nordvpn.com/boxing-day/)** · Up to 78% off + 3 extra months · ends Dec 26, 2026
+- **[ExpressVPN](https://www.expressvpn.com/order)** · Up to 80% off — Basic $2.99/mo, Advanced $3.99/mo, Pro $6.99/mo (28 months) · ends Dec 29, 2026
 
 ## 🎓 Certifications & Exam Vouchers
 
@@ -76,8 +76,6 @@
 
 | Status | Vendor | Offer | Discount | Code | Ends | Verified |
 |---|---|---|---|---|---|---|
-| 🔥 Ending soon | **[GL.iNet](https://www.gl-inet.com/en-us/pages/holiday-tech-deals2026)** | Holiday Tech Deals on travel, VPN and Wi-Fi 7 routers and the Comet KVM<br><sub>ℹ️ Runs Dec 7–20, 2026 (PST), so it ends today. Not valid on new arrivals, backorders or pre-orders.</sub> | Up to 20% off | _auto_ | Dec 20, 2026 | ✔️ vendor |
-| 🔥 Ending soon | **[Ledger](https://shop.ledger.com/pages/holiday-specials)** | Holiday specials on hardware wallets (Nano Gen5, Flex and more)<br><sub>ℹ️ Banner on the shop: "Save up to 30% on the best holiday gifts — only til Dec 20". Ends today.</sub> | Up to 30% off (e.g. Nano Gen5 $143, Flex $174) | _auto_ | Dec 20, 2026 | ✔️ vendor |
 | ✅ Live | **[Hak5](https://shop.hak5.org/)** | Holiday Gift Packs of pentest gear (USB Rubber Ducky, Bash Bunny, WiFi Pineapple, etc.)<br><sub>ℹ️ Shown on the shop as "Holiday Sales" / "Holiday Gift Packs". End date not published. Hak5's separate November code (H4CK3DN0V26) is excluded here — check whether it still applies at checkout. The express-shipping cutoff for Christmas delivery (Dec 19) has passed.</sub> | Up to 60% off gift packs (e.g. Essential Ducky Gift Pack $245 → $99) | _auto_ | — | ✔️ vendor |
 
 ## 📖 Books & Ebooks
@@ -144,6 +142,8 @@ These vendors ran a Christmas / holiday / New Year sale **last season (Dec 2025 
 
 | Vendor | Offer | Discount | Ended |
 |---|---|---|---|
+| [GL.iNet](https://www.gl-inet.com/en-us/pages/holiday-tech-deals2026) | Holiday Tech Deals on travel, VPN and Wi-Fi 7 routers and the Comet KVM | Up to 20% off | Dec 20, 2026 |
+| [Ledger](https://shop.ledger.com/pages/holiday-specials) | Holiday specials on hardware wallets (Nano Gen5, Flex and more) | Up to 30% off (e.g. Nano Gen5 $143, Flex $174) | Dec 20, 2026 |
 | [SadServers — Advent of Sysadmin 2026](https://sadservers.com/advent) | Daily "fix the broken Linux server" troubleshooting challenges (Linux / DevOps) | Free | Dec 12, 2026 |
 
 </details>
