@@ -24,9 +24,9 @@
 > Prices, codes and dates change without notice. **Always confirm on the vendor's checkout page before you pay.** Spot something wrong or a new deal? [Open an issue](../../issues/new/choose) or send a PR.
 
 <!-- DEALS:START -->
-**22 live** · **0 upcoming** · **13 not announced yet** · 3 expired — _statuses auto-refreshed Dec 21, 2026_
+**22 live** · **0 upcoming** · **13 not announced yet** · 3 expired — _statuses auto-refreshed Dec 22, 2026_
 
-> 🎄 4 days to Christmas · 🎆 11 days to New Year
+> 🎄 3 days to Christmas · 🎆 10 days to New Year
 
 ## ⭐ Featured deals
 
@@ -88,13 +88,13 @@
 
 | Status | Vendor | Offer | Discount | Code | Ends | Verified |
 |---|---|---|---|---|---|---|
+| 🔥 Ending soon | **[OSINT4Fun — Advent of OSINT 2026](https://en.osint4fun.eu/)** | Daily OSINT investigation challenges (4th edition)<br><sub>ℹ️ Announced on osint4fun.eu on Nov 18, 2026. Dates from the Advent of Hacks list.</sub> | Free | — | Dec 24, 2026 | ✔️ vendor |
+| 🔥 Ending soon | **[TryHackMe — Advent of Cyber 2026](https://tryhackme.com/adventofcyber26)** | 24 daily beginner-friendly hands-on security challenges in the browser, $200,000+ in prizes<br><sub>ℹ️ A new challenge unlocks daily at 4 PM GMT, Dec 1–24. Completing rooms earns prize-draw entries. This year it supports MiDO Academy.</sub> | Free | — | Dec 24, 2026 | ✔️ vendor |
 | ✅ Live | **[Flagvent 2026](https://flagvent.org/)** | Community-run CTF advent calendar, one challenge a day through December<br><sub>ℹ️ Runs throughout December. The Advent of Hacks list gives Dec 25 as the end date, but the organiser hasn't confirmed it. Flag format fv26{...}. Still live on Dec 20.</sub> | Free | — | — | ✔️ vendor |
 | ✅ Live | **[Frosty Bytes — Cyber Advent CTF 2026](https://hacking.frostybytes.uk/)** | 24 daily Christmas challenges (crypto, forensics, reverse engineering, web) with live Alpine Linux terminals in the browser<br><sub>ℹ️ The site shows "24 Days of Christmas Challenges" but no exact dates.</sub> | Free | — | — | ✔️ vendor |
-| ✅ Live | **[OSINT4Fun — Advent of OSINT 2026](https://en.osint4fun.eu/)** | Daily OSINT investigation challenges (4th edition)<br><sub>ℹ️ Announced on osint4fun.eu on Nov 18, 2026. Dates from the Advent of Hacks list.</sub> | Free | — | Dec 24, 2026 | ✔️ vendor |
 | ✅ Live | **[pwn.college — Advent of Pwn 2026](https://pwn.college/)** | Daily binary-exploitation (pwn) challenges through December<br><sub>ℹ️ Dates confirmed by the organiser according to the Advent of Hacks list; the event page wasn't visible on pwn.college on Dec 20. The list now links to lowlevel.academy for this event.</sub> | Free | — | Dec 25, 2026 | ⚠️ unconfirmed |
 | ✅ Live | **[SANS — Holiday Hack Challenge 2026](https://www.sans.org/cyber-ranges/holiday-hack-challenge)** | "The Pyramid on the Ice": free hacking game with web, cloud, reverse engineering, AI/ML and forensics challenges<br><sub>ℹ️ 23rd edition; Grand Challenges built with Microsoft. Prizes include a SANS OnDemand course and Summit pass. Winners announced Jan 20, 2027.</sub> | Free | — | Jan 05, 2027 | ✔️ vendor |
 | ✅ Live | **[STAR Labs — Hex Advent 2026](https://hex-advent.starlabs.sg/)** | Daily security challenges from STAR Labs SG<br><sub>ℹ️ Dates from the Advent of Hacks list; the event site didn't respond at check time.</sub> | Free | — | Dec 31, 2026 | ⚠️ unconfirmed |
-| ✅ Live | **[TryHackMe — Advent of Cyber 2026](https://tryhackme.com/adventofcyber26)** | 24 daily beginner-friendly hands-on security challenges in the browser, $200,000+ in prizes<br><sub>ℹ️ A new challenge unlocks daily at 4 PM GMT, Dec 1–24. Completing rooms earns prize-draw entries. This year it supports MiDO Academy.</sub> | Free | — | Dec 24, 2026 | ✔️ vendor |
 
 ## 👀 Watchlist — not announced yet
 
