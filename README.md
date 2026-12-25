@@ -24,9 +24,9 @@
 > Prices, codes and dates change without notice. **Always confirm on the vendor's checkout page before you pay.** Spot something wrong or a new deal? [Open an issue](../../issues/new/choose) or send a PR.
 
 <!-- DEALS:START -->
-**22 live** · **0 upcoming** · **13 not announced yet** · 3 expired — _statuses auto-refreshed Dec 24, 2026_
+**20 live** · **0 upcoming** · **13 not announced yet** · 5 expired — _statuses auto-refreshed Dec 25, 2026_
 
-> 🎄 1 days to Christmas · 🎆 8 days to New Year
+> 🎄 **Christmas is today!** · 🎆 7 days to New Year
 
 ## ⭐ Featured deals
 
@@ -38,11 +38,11 @@
 
 ### ⏰ Ending next
 
-- **[OSINT4Fun — Advent of OSINT 2026](https://en.osint4fun.eu/)** · Free · ends Dec 24, 2026
-- **[TryHackMe — Advent of Cyber 2026](https://tryhackme.com/adventofcyber26)** · Free · ends Dec 24, 2026
 - **[pwn.college — Advent of Pwn 2026](https://pwn.college/)** · Free · ends Dec 25, 2026
 - **[NordVPN](https://nordvpn.com/boxing-day/)** · Up to 78% off + 3 extra months · ends Dec 26, 2026
 - **[ExpressVPN](https://www.expressvpn.com/order)** · Up to 80% off — Basic $2.99/mo, Advanced $3.99/mo, Pro $6.99/mo (28 months) · ends Dec 29, 2026
+- **[pCloud](https://www.pcloud.com/lifetime-plans.html)** · Up to ~61% off (e.g. 3-in-1 Family bundle €1,927 → €759, 2 TB €999 → €549) · ends Dec 29, 2026
+- **[Hack The Box Academy](https://academy.hackthebox.com/news/get-10-off-htb-academy-silver-and-gold-annual-subscriptions)** · 10% off annual plans — code `ACAD10OFF2026` · ends Dec 31, 2026
 
 ## 🎓 Certifications & Exam Vouchers
 
@@ -88,9 +88,7 @@
 
 | Status | Vendor | Offer | Discount | Code | Ends | Verified |
 |---|---|---|---|---|---|---|
-| 🔥 Ending soon | **[OSINT4Fun — Advent of OSINT 2026](https://en.osint4fun.eu/)** | Daily OSINT investigation challenges (4th edition)<br><sub>ℹ️ Announced on osint4fun.eu on Nov 18, 2026. Dates from the Advent of Hacks list.</sub> | Free | — | Dec 24, 2026 | ✔️ vendor |
 | 🔥 Ending soon | **[pwn.college — Advent of Pwn 2026](https://pwn.college/)** | Daily binary-exploitation (pwn) challenges through December<br><sub>ℹ️ Dates confirmed by the organiser according to the Advent of Hacks list; the event page wasn't visible on pwn.college on Dec 20. The list now links to lowlevel.academy for this event.</sub> | Free | — | Dec 25, 2026 | ⚠️ unconfirmed |
-| 🔥 Ending soon | **[TryHackMe — Advent of Cyber 2026](https://tryhackme.com/adventofcyber26)** | 24 daily beginner-friendly hands-on security challenges in the browser, $200,000+ in prizes<br><sub>ℹ️ A new challenge unlocks daily at 4 PM GMT, Dec 1–24. Completing rooms earns prize-draw entries. This year it supports MiDO Academy.</sub> | Free | — | Dec 24, 2026 | ✔️ vendor |
 | ✅ Live | **[Flagvent 2026](https://flagvent.org/)** | Community-run CTF advent calendar, one challenge a day through December<br><sub>ℹ️ Runs throughout December. The Advent of Hacks list gives Dec 25 as the end date, but the organiser hasn't confirmed it. Flag format fv26{...}. Still live on Dec 20.</sub> | Free | — | — | ✔️ vendor |
 | ✅ Live | **[Frosty Bytes — Cyber Advent CTF 2026](https://hacking.frostybytes.uk/)** | 24 daily Christmas challenges (crypto, forensics, reverse engineering, web) with live Alpine Linux terminals in the browser<br><sub>ℹ️ The site shows "24 Days of Christmas Challenges" but no exact dates.</sub> | Free | — | — | ✔️ vendor |
 | ✅ Live | **[SANS — Holiday Hack Challenge 2026](https://www.sans.org/cyber-ranges/holiday-hack-challenge)** | "The Pyramid on the Ice": free hacking game with web, cloud, reverse engineering, AI/ML and forensics challenges<br><sub>ℹ️ 23rd edition; Grand Challenges built with Microsoft. Prizes include a SANS OnDemand course and Summit pass. Winners announced Jan 20, 2027.</sub> | Free | — | Jan 05, 2027 | ✔️ vendor |
@@ -144,7 +142,9 @@ These vendors ran a Christmas / holiday / New Year sale **last season (Dec 2025 
 |---|---|---|---|
 | [GL.iNet](https://www.gl-inet.com/en-us/pages/holiday-tech-deals2026) | Holiday Tech Deals on travel, VPN and Wi-Fi 7 routers and the Comet KVM | Up to 20% off | Dec 20, 2026 |
 | [Ledger](https://shop.ledger.com/pages/holiday-specials) | Holiday specials on hardware wallets (Nano Gen5, Flex and more) | Up to 30% off (e.g. Nano Gen5 $143, Flex $174) | Dec 20, 2026 |
+| [OSINT4Fun — Advent of OSINT 2026](https://en.osint4fun.eu/) | Daily OSINT investigation challenges (4th edition) | Free | Dec 24, 2026 |
 | [SadServers — Advent of Sysadmin 2026](https://sadservers.com/advent) | Daily "fix the broken Linux server" troubleshooting challenges (Linux / DevOps) | Free | Dec 12, 2026 |
+| [TryHackMe — Advent of Cyber 2026](https://tryhackme.com/adventofcyber26) | 24 daily beginner-friendly hands-on security challenges in the browser, $200,000+ in prizes | Free | Dec 24, 2026 |
 
 </details>
 
