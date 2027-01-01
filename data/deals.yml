@@ -112,6 +112,18 @@ deals:
     notes: "Reported from search results for the pricing page, plus daily codes given out in Advent of Cyber videos (e.g. DAY14, DAY18), also 30% off. TryHackMe blocks automated checks, so we couldn't confirm the code or the end date. Annual billing only. The 40% Cyber Weekend sale (ended Dec 1) is excluded."
     last_checked: 2026-12-20
 
+  - vendor: Cold Edge Trainings
+    category: training
+    offer: "New Year sale: Practical Android App Security Testing, a written course with lab APKs and a hosted lab API"
+    discount: "20% off ($1,499 → $1,199)"
+    code: "NEWYEAR27"
+    starts: 2027-01-01
+    ends: 2027-01-11
+    url: https://www.coldedgetrainings.com/practical-android-app-security-testing
+    source: vendor
+    notes: "Ends Jan 11, 11:59 PM PT. Enter the code at checkout. One learner per purchase. Submitted by the vendor."
+    last_checked: 2027-01-01
+
   # ───────────────────────── Password managers, VPNs & security software ─────────────────────────
 
   - vendor: 1Password
