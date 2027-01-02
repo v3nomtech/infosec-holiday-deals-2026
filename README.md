@@ -24,9 +24,9 @@
 > Prices, codes and dates change without notice. **Always confirm on the vendor's checkout page before you pay.** Spot something wrong or a new deal? [Open an issue](../../issues/new/choose) or send a PR.
 
 <!-- DEALS:START -->
-**12 live** · **0 upcoming** · **13 not announced yet** · 13 expired — _statuses auto-refreshed Jan 01, 2027_
+**11 live** · **0 upcoming** · **13 not announced yet** · 14 expired — _statuses auto-refreshed Jan 02, 2027_
 
-> 🎄 358 days to Christmas · 🎆 **New Year is today!**
+> 🎄 357 days to Christmas · 🎆 364 days to New Year
 
 ## ⭐ Featured deals
 
@@ -38,7 +38,6 @@
 
 ### ⏰ Ending next
 
-- **[Manning](https://www.manning.com/dotd)** · 45% off the daily deal · ends Jan 01, 2027
 - **[OffSec](https://www.offsec.com/products/learn-one/)** · 20% off — $2,749 → $2,199/year · ends Jan 04, 2027
 - **[Surfshark](https://surfshark.com/deals)** · Winter deal pricing (reported as up to 89% off + 3 extra months) · ends Jan 04, 2027
 - **[SANS — Holiday Hack Challenge 2026](https://www.sans.org/cyber-ranges/holiday-hack-challenge)** · Free · ends Jan 05, 2027
@@ -48,30 +47,24 @@
 
 | Status | Vendor | Offer | Discount | Code | Ends | Verified |
 |---|---|---|---|---|---|---|
+| 🔥 Ending soon | **[OffSec](https://www.offsec.com/products/learn-one/)** | Learn One annual subscription (one 200/300-level course + labs + 2 exam attempts)<br><sub>OSCP+, OSEP, OSWE, OSED, OSWA, OSDA, OSTH, OSIR</sub><br><sub>ℹ️ Year-end "Level 20" promo that runs through the holidays (not a Black Friday deal). Auto-applied. Ends Jan 4, 23:59 EST. Individual learners only. Learn One only — Course + Cert Bundle and CyberCore are full price. Heads-up: as of Dec 8 the site banner calls this "savings extended"; the promo itself started Nov 2 and the FAQ end date is still Jan 4.</sub> | 20% off — $2,749 → $2,199/year | _auto_ | Jan 04, 2027 | ✔️ vendor |
 | ✅ Live | **[INE](https://ine.com/security/certifications/ejpt-certification)** | "December Certification Sale": certification vouchers bundled with the training for them<br><sub>eJPT, eCPPT, eWPT, eWPTX, eCIR, eMAPT</sub><br><sub>ℹ️ The "December Certification Sale" banner with a countdown appears on INE's eJPT page in search results. INE blocks automated checks, so we couldn't read the end date or confirm prices; check at checkout. The Black Friday sale that ended Dec 1 is excluded.</sub> | Up to 50% off certifications + training | _auto_ | — | ✔️ vendor |
-| ✅ Live | **[OffSec](https://www.offsec.com/products/learn-one/)** | Learn One annual subscription (one 200/300-level course + labs + 2 exam attempts)<br><sub>OSCP+, OSEP, OSWE, OSED, OSWA, OSDA, OSTH, OSIR</sub><br><sub>ℹ️ Year-end "Level 20" promo that runs through the holidays (not a Black Friday deal). Auto-applied. Ends Jan 4, 23:59 EST. Individual learners only. Learn One only — Course + Cert Bundle and CyberCore are full price. Heads-up: as of Dec 8 the site banner calls this "savings extended"; the promo itself started Nov 2 and the FAQ end date is still Jan 4.</sub> | 20% off — $2,749 → $2,199/year | _auto_ | Jan 04, 2027 | ✔️ vendor |
 
 ## 🔐 Password Managers, VPNs & Security Software
 
 | Status | Vendor | Offer | Discount | Code | Ends | Verified |
 |---|---|---|---|---|---|---|
+| 🔥 Ending soon | **[Surfshark](https://surfshark.com/deals)** | "Winter deal" on 2-year Surfshark Starter and Surfshark One plans (VPN, plus antivirus and alerts on One)<br><sub>ℹ️ The Winter deal badge and the Jan 4, 2027 end date are on Surfshark's deals page. The percentage comes from a third-party roundup, so check the price at checkout. First term only; renews at the regular price.</sub> | Winter deal pricing (reported as up to 89% off + 3 extra months) | _auto_ | Jan 04, 2027 | ✔️ vendor |
 | ✅ Live | **[1Password](https://1password.com/pricing/password-manager)** | Individual and Families plans — first year, annual billing, new customers<br><sub>ℹ️ Shown on the pricing page as "Holiday sale: Save 25%". New customers only; renews at the regular price. Branded "Holiday sale 2026" on 1Password's holiday page. Not valid on gift cards. End date not published. Still shown on Dec 20.</sub> | 25% off the first year (Individual $2.99/mo, Families $4.49/mo) | _auto_ | — | ✔️ vendor |
 | ✅ Live | **[CyberGhost](https://www.cyberghostvpn.com/buy)** | "Holidays 2026" offer on the 2-year VPN plan, plus extra months<br><sub>ℹ️ CyberGhost's site carries a "Holidays 2026" banner, but third-party sites quote different prices. CyberGhost blocks automated checks, so check the price at checkout. 45-day money-back guarantee. End date not published.</sub> | Reported as 83–88% off the 2-year plan (about $1.59–$2.19/mo) + extra months | _auto_ | — | ⚠️ unconfirmed |
 | ✅ Live | **[ESET](https://www.eset.com/us/)** | "Winter Savings" on ESET HOME Security Essential, Premium and Ultimate<br><sub>ℹ️ Banner on ESET's US site: "Winter Savings — Ends Jan 12". The WINTER2026 code is applied by the buy buttons (variants WINTER2026-EHSP / -EHSU). TechRadar reports 30% off with the code. Germany has a separate "Super X-MAS" sale, Dec 14 – Jan 14 (30% off). New customers only. The CYBER2026 Black Friday code is excluded.</sub> | Up to 50% off (US) | `WINTER2026` | Jan 12, 2027 | ✔️ vendor |
 | ✅ Live | **[Kaspersky](https://www.kaspersky.com/)** | Kaspersky Premium (antivirus, VPN, password manager, identity protection)<br><sub>ℹ️ "New year, smarter protection" offer on the homepage. End date not published. Kaspersky products can't be sold in the US (2024 Commerce Department ban), so this offer is for other regions only.</sub> | 27% off (shown on the homepage) | _auto_ | — | ✔️ vendor |
-| ✅ Live | **[Surfshark](https://surfshark.com/deals)** | "Winter deal" on 2-year Surfshark Starter and Surfshark One plans (VPN, plus antivirus and alerts on One)<br><sub>ℹ️ The Winter deal badge and the Jan 4, 2027 end date are on Surfshark's deals page. The percentage comes from a third-party roundup, so check the price at checkout. First term only; renews at the regular price.</sub> | Winter deal pricing (reported as up to 89% off + 3 extra months) | _auto_ | Jan 04, 2027 | ✔️ vendor |
 
 ## 🔑 Security Hardware
 
 | Status | Vendor | Offer | Discount | Code | Ends | Verified |
 |---|---|---|---|---|---|---|
 | ✅ Live | **[Hak5](https://shop.hak5.org/)** | Holiday Gift Packs of pentest gear (USB Rubber Ducky, Bash Bunny, WiFi Pineapple, etc.)<br><sub>ℹ️ Shown on the shop as "Holiday Sales" / "Holiday Gift Packs". End date not published. Hak5's separate November code (H4CK3DN0V26) is excluded here — check whether it still applies at checkout. The express-shipping cutoff for Christmas delivery (Dec 19) has passed.</sub> | Up to 60% off gift packs (e.g. Essential Ducky Gift Pack $245 → $99) | _auto_ | — | ✔️ vendor |
-
-## 📖 Books & Ebooks
-
-| Status | Vendor | Offer | Discount | Code | Ends | Verified |
-|---|---|---|---|---|---|---|
-| 🔥 Ending soon | **[Manning](https://www.manning.com/dotd)** | "Countdown to 2027" Deal of the Day: a different ebook / pBook / liveVideo every day (security, cloud, AI, dev)<br><sub>ℹ️ A new deal every day until New Year's Day. Manning gives $1 to Island Harvest for every purchase in December. On Dec 1 only (GivingTuesday), everything is 50% off sitewide.</sub> | 45% off the daily deal | _auto_ | Jan 01, 2027 | ✔️ vendor |
 
 ## 🎁 Free Holiday Events & CTFs
 
@@ -132,6 +125,7 @@ These vendors ran a Christmas / holiday / New Year sale **last season (Dec 2025 
 | [GL.iNet](https://www.gl-inet.com/en-us/pages/holiday-tech-deals2026) | Holiday Tech Deals on travel, VPN and Wi-Fi 7 routers and the Comet KVM | Up to 20% off | Dec 20, 2026 |
 | [Hack The Box Academy](https://academy.hackthebox.com/news/get-10-off-htb-academy-silver-and-gold-annual-subscriptions) | Silver Annual and Gold Annual Academy subscriptions | 10% off annual plans | Dec 31, 2026 |
 | [Ledger](https://shop.ledger.com/pages/holiday-specials) | Holiday specials on hardware wallets (Nano Gen5, Flex and more) | Up to 30% off (e.g. Nano Gen5 $143, Flex $174) | Dec 20, 2026 |
+| [Manning](https://www.manning.com/dotd) | "Countdown to 2027" Deal of the Day: a different ebook / pBook / liveVideo every day (security, cloud, AI, dev) | 45% off the daily deal | Jan 01, 2027 |
 | [NordVPN](https://nordvpn.com/boxing-day/) | Christmas / Boxing Day deal on 1-year and 2-year plans, plus 3 extra months | Up to 78% off + 3 extra months | Dec 26, 2026 |
 | [OSINT4Fun — Advent of OSINT 2026](https://en.osint4fun.eu/) | Daily OSINT investigation challenges (4th edition) | Free | Dec 24, 2026 |
 | [pCloud](https://www.pcloud.com/lifetime-plans.html) | Christmas sale on lifetime plans, including the 3-in-1 Family Lifetime bundle (storage + Encryption + Pass) | Up to ~61% off (e.g. 3-in-1 Family bundle €1,927 → €759, 2 TB €999 → €549) | Dec 29, 2026 |
